@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "casino-club-amunis"
+  },
+  "targets": {
+    "casino-club-amunis": {
+      "hosting": {
+        "doctor-admin":[
+          "doctor-hub-admin"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+/* src/App.css */
+@import "tailwindcss";
+
+.input-field-half{
+    width: 48%;
+}

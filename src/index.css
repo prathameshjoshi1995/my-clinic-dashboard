@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+* {
+  font-family: 'Poppins', sans-serif;
+}
+
+.text-darker-than-secondary {
+  color: #484646; /* Customize this value as needed */
+}
+
+.text-theme-color{
+  color:#6984EC
+}
+/* Custom hover states for buttons */
+.hover\:bg-slate-50:hover {
+  background-color: #f8fafc;
+}
+
+.hover\:bg-blue-50:hover {
+  background-color: #eff6ff;
+}
+
+.hover\:text-blue-700:hover {
+  color: #1d4ed8;
+}
+
+/* Custom transition classes */
+.transition-all {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Custom shadow for soft shadows */
+.shadow-sm {
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+/* Custom border radius */
+.rounded-xl {
+  border-radius: 0.75rem;
+}
+
+.rounded-lg {
+  border-radius: 0.5rem;
+}
+
+.rounded-pill {
+  border-radius: 50rem;
+}
